@@ -13,3 +13,6 @@ body{background:var(--paper)}header{border-bottom:0;padding-bottom:23px}.wordmar
 
 /* Match the primary profile buttons. */
 .profile-links a:first-child,.profile-links a.cv-primary{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:144px;height:32px;padding:6px 12px;border:0;border-radius:6px;font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap}
+
+/* Softer background for the academic CV link. */
+.profile-links .cv-primary{background:rgba(48,74,115,.82)}
